@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi there 👋 I am Gemechu Fekadu
+👨‍💻 Software Engineering student passionate about technology and innovation.  
 
-<!--
-**Gamulaa/Gamulaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌐 Skilled in frontend development using HTML, CSS, and JavaScript.  
 
-Here are some ideas to get you started:
+💻 Experienced in C++ programming and problem-solving.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Interested in building modern and impactful applications.  
+
+📚 Currently improving my backend development skills.  
+
+🔧 Working toward becoming a professional full-stack developer.  
+
+💡 Enjoy creating real-world projects and learning new technologies.  
+
+🌍 Dedicated to using technology to solve real-life problems and inspire others.
